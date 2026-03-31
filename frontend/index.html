@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Thrift-Flip Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Thrift-Flip-Store</div>
+        <nav>
+            <ul>
+                <li><a href="#men">Men</a></li>
+                <li><a href="#women">Women</a></li>
+                <li><a href="#products">All Product</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="icons">
+            <i class="fa fa-shopping-cart" id="cart-icon"></i>
+            <i class="fa fa-search" id="search-icon"></i>
+            <span id="cart-count">0</span>
+            <input type="text" id="search-bar" placeholder="Search items...">
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>New Arrivals</h1>
+            <a href="#" class="btn" onclick="loadProducts()">Shop Now</a>
+        </div>
+    </section>
+     <!-- Cart section-->
+    <section id="cart-section">
+        <h2>Your Cart </h2>
+        <div id="cart-items"></div>
+        <h3>Total: Rs. <span id="cart-total">0</span></h3>
+    </section>
+
+    <!-- Product Section --> 
+     <section class="products" id="men"> 
+        <h2>Men's Collection</h2> 
+        <div class="product"> 
+            <img src="images/men1.jpg" alt="Ripped Skinny Jeans"> 
+            <h3>Ripped Skinny Jeans</h3> 
+            <p><strong>Rs. 2400</strong></p> 
+            <button class="add-to-cart">Add to Cart</button>
+        </div> 
+        <div class="product"> 
+            <img src="images/men2.jpg" alt="Mega Ripped Jeans"> 
+            <h3>Mega Ripped Jeans</h3> 
+            <p><strong>Rs. 1999</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/men3.jpg" alt="Washed Skinny Jeans"> 
+            <h3>Washed Skinny Jeans</h3> 
+            <p><strong>Rs. 2000</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product">
+            <img src="images/men4.jpg" alt="Vintage Skinny Jeans">
+            <h3>Vintage Skinny Jeans</h3>
+            <p><strong>Rs. 1500</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/men5.jpg" alt="Classic Denim Jeans"> 
+            <h3>Classic Denim Jeans</h3> 
+            <p><strong>Rs. 1800</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/men6.jpg" alt="Classic Denim Jeans"> 
+            <h3>Relaxed Jeans</h3> 
+            <p><strong>Rs. 2800</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/men7.jpg" alt="Classic Denim Jeans"> 
+            <h3>Cargo Jeans</h3> 
+            <p><strong>Rs. 1500</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/men8.jpg" alt="Classic Denim Jeans"> 
+            <h3>Tapered Jeans</h3> 
+            <p><strong>Rs. 2000</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+    </section> 
+    <!-- Women's Section --> 
+     <section class="products" id="women"> 
+        <h2>Women's Collection</h2> 
+        <div class="product"> 
+            <img src="images/women1.jpg" alt="High Waist Jeans"> 
+            <h3>High-Waist Jeans</h3> 
+            <p><strong>Rs. 2200</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women2.jpg" alt="Boyfriend Jeans"> 
+            <h3>Boyfriend Jeans</h3> 
+            <p><strong>Rs. 2100</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women3.jpg" alt="High Waist Jeans"> 
+            <h3>Flared Jeans</h3> 
+            <p><strong>Rs. 2000</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> <div class="product"> 
+            <img src="images/women4.jpg" alt="High Waist Jeans"> 
+            <h3>Wide-Leg Jeans</h3> 
+            <p><strong>Rs. 1800</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women5.jpg" alt="High Waist Jeans"> 
+            <h3>Bootcut Jeans</h3> 
+            <p><strong>Rs. 2400</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women6.jpg" alt="High Waist Jeans"> 
+            <h3> Cargo Jeans</h3> 
+            <p><strong>Rs. 1700</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women7.jpg" alt="High Waist Jeans"> 
+            <h3>Baggy Jeans</h3> 
+            <p><strong>Rs. 2200</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+        <div class="product"> 
+            <img src="images/women8.jpg" alt="High Waist Jeans"> 
+            <h3>Mid-Rise Jeans</h3> 
+            <p><strong>Rs. 2200</strong></p> 
+            <button class="add-to-cart">Add to Cart</button> 
+        </div> 
+    </section>
+    <!-- All products-->
+    <div id="products">
+    <section class="products" id="men">
+        <h2>Men's Collection</h2>
+        <div id="men-products" class="product-grid"></div>
+    </section>
+
+    <section class="products" id="women">
+        <h2>Women's Collection</h2>
+        <div id="women-products" class="product-grid"></div>
+    </section>
+    </div>
+    <!-- Subscription Section -->
+    <section class="subscribe">
+        <h2>Subscribe</h2>
+        <p>To get special offers and VIP treatment:</p>
+        <form>
+            <input type="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+   
+
+    <!-- Footer -->
+    <footer>
+        <div class="contact" id="contact">
+            <h3>Contact</h3>
+            <form>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <div class="about" id="about">
+            <h3>About</h3>
+            <ul>
+                <li><a href="#">We're Hiring</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Find Store</a></li>
+                <li><a href="#">Shipment</a></li>
+                <li><a href="#">Return Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="store-info">
+            <h3>The Thrift-Flip-Store</h3>
+            <p>India, Hyderabad, Telangana</p>
+            <p>📞 8011307741</p>
+            <p>✉ thriftflipstore@gmail.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
